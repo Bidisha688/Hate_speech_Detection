@@ -123,5 +123,5 @@ Labels: `0=Hate Speech, 1=Offensive, 2=Neutral`
 ## 👨‍💻 Authors
 - Ashif Mondal  
 - Diya Neogi  
-- **Arpon Roy**  
-- Bidisha Saha  
+- Arpon Roy  
+- **Bidisha Saha**  
